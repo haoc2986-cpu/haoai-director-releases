@@ -32,25 +32,26 @@
 
 ## 下载安装（Windows x64）
 
-当前最新正式版：**`v1.3.4`**（Windows 10 / 11 64 位）
+当前最新正式版：**`v1.3.4`**（Windows 10 / 11 64 位 · OV 代码签名版）
 
 | 下载线路 | 说明 | 下载地址 |
 |---|---|---|
-| **国内高速直链（推荐）** | 腾讯云国内节点高速下载 | [HaoAI-Director-1.3.4-Windows-x64.exe](https://download.haoaicenter.com/releases/pi/win-x64/HaoAI-Director-1.3.4-Windows-x64.exe) |
-| **香港备用直链** | 官方海外备用下载线路 | [HaoAI-Director-1.3.4-Windows-x64.exe](https://api.haoaicenter.com/downloads/pi/win-x64/HaoAI-Director-1.3.4-Windows-x64.exe) |
-| **GitHub Releases** | 国际镜像与历史版本归档 | [前往 Releases 页面下载](https://github.com/haoc2986-cpu/haoai-director-releases/releases/tag/v1.3.4) |
+| **国内高速直链（推荐）** | 腾讯云国内节点高速下载（已签名引导包） | [HaoAI-Director-1.3.4-Windows-x64-signed.exe](https://download.haoaicenter.com/releases/pi/win-x64/HaoAI-Director-1.3.4-Windows-x64-signed.exe) |
+| **官网统一最新入口** | 自动跳转最新官方正式签名安装包 | [haoaicenter.com/api/downloads/latest](https://haoaicenter.com/api/downloads/latest) |
+| **GitHub Releases** | 国际镜像与历史版本归档（已签名引导包） | [前往 Releases 页面下载](https://github.com/haoc2986-cpu/haoai-director-releases/releases/tag/v1.3.4) |
 
-### 安装包完整性校验（`v1.3.4`）
+### 安装包完整性与代码签名校验（`v1.3.4`）
 
-- **文件名**：`HaoAI-Director-1.3.4-Windows-x64.exe`
-- **文件大小**：`552,738,876` 字节（约 527.1 MB）
-- **SHA-256**：
+- **文件名**：`HaoAI-Director-1.3.4-Windows-x64-signed.exe`
+- **文件大小**：`552,749,504` 字节（约 527.1 MB）
+- **代码签名**：Windows Authenticode `Valid`（OV 代码签名 + `Certum Timestamp 2026` 时间戳，仅签外层安装器，支持应用内平滑自动更新至后续版本）
+- **SHA-256**（同步留档于 [CHECKSUMS.txt](CHECKSUMS.txt)）：
   ```text
-  da68ebf04def35f12242c0b0fdbc6b0dbd90fce335839873b9ced4caa647748b
+  e4af3be6d12f9a7cf1c277746bf39d617f666c2597bb00e42c47a102fe83508c
   ```
 - **Windows 校验命令（PowerShell / CMD）**：
   ```powershell
-  certutil -hashfile HaoAI-Director-1.3.4-Windows-x64.exe SHA256
+  certutil -hashfile HaoAI-Director-1.3.4-Windows-x64-signed.exe SHA256
   ```
 
 ---
@@ -70,7 +71,7 @@
 
 ## 快速开始
 
-1. 下载并运行 `HaoAI-Director-1.3.4-Windows-x64.exe` 完成安装。
+1. 下载并运行 `HaoAI-Director-1.3.4-Windows-x64-signed.exe` 完成安装。
 2. 前往 [好AI官网（haoaicenter.com）](https://haoaicenter.com) 注册登录并开通对应套餐。
 3. 打开 **好AI导演**，一键登录/连接账号后即可同步模型配置并开始创作。
 4. 应用内置自动更新，后续版本发布后将在启动时自动检测提示升级。

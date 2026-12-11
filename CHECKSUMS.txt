@@ -1,0 +1,4 @@
+# 好AI导演（HaoAI Director）v1.3.4 正式版（已签名引导安装包）SHA-256 校验清单
+# 文件大小：552,749,504 bytes
+# 代码签名：Windows Authenticode Valid（OV 代码签名 + Certum Timestamp 2026 时间戳）
+e4af3be6d12f9a7cf1c277746bf39d617f666c2597bb00e42c47a102fe83508c  HaoAI-Director-1.3.4-Windows-x64-signed.exe
