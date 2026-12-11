@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/haoc2986-cpu/haoai-director-releases/releases/latest">
-    <img alt="Latest Release" src="https://img.shields.io/badge/release-v1.3.2-22c55e">
+    <img alt="Latest Release" src="https://img.shields.io/badge/release-v1.3.3-22c55e">
   </a>
   <img alt="Platform" src="https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-0ea5e9">
   <a href="LICENSE">
@@ -32,25 +32,25 @@
 
 ## 下载安装（Windows x64）
 
-当前最新正式版：**`v1.3.2`**（Windows 10 / 11 64 位）
+当前最新正式版：**`v1.3.3`**（Windows 10 / 11 64 位）
 
 | 下载线路 | 说明 | 下载地址 |
 |---|---|---|
-| **国内高速直链（推荐）** | 腾讯云国内节点高速下载 | [HaoAI-Director-1.3.2-Windows-x64.exe](https://download.haoaicenter.com/releases/pi/win-x64/HaoAI-Director-1.3.2-Windows-x64.exe) |
-| **香港备用直链** | 官方海外备用下载线路 | [HaoAI-Director-1.3.2-Windows-x64.exe](https://api.haoaicenter.com/downloads/pi/win-x64/HaoAI-Director-1.3.2-Windows-x64.exe) |
-| **GitHub Releases** | 国际镜像与历史版本归档 | [前往 Releases 页面下载](https://github.com/haoc2986-cpu/haoai-director-releases/releases/tag/v1.3.2) |
+| **国内高速直链（推荐）** | 腾讯云国内节点高速下载 | [HaoAI-Director-1.3.3-Windows-x64.exe](https://download.haoaicenter.com/releases/pi/win-x64/HaoAI-Director-1.3.3-Windows-x64.exe) |
+| **香港备用直链** | 官方海外备用下载线路 | [HaoAI-Director-1.3.3-Windows-x64.exe](https://api.haoaicenter.com/downloads/pi/win-x64/HaoAI-Director-1.3.3-Windows-x64.exe) |
+| **GitHub Releases** | 国际镜像与历史版本归档 | [前往 Releases 页面下载](https://github.com/haoc2986-cpu/haoai-director-releases/releases/tag/v1.3.3) |
 
-### 安装包完整性校验（`v1.3.2`）
+### 安装包完整性校验（`v1.3.3`）
 
-- **文件名**：`HaoAI-Director-1.3.2-Windows-x64.exe`
-- **文件大小**：`552,731,438` 字节（约 527.1 MB）
+- **文件名**：`HaoAI-Director-1.3.3-Windows-x64.exe`
+- **文件大小**：`552,737,489` 字节（约 527.1 MB）
 - **SHA-256**：
   ```text
-  f87171f7a8f7156b938da8a3aeb0020c3aeab5de54fe1384f1c485f941e6217b
+  ebd0fe7b893d40916356fc3c0b398e69a0c834eb4dbe2b578a13386fc4644a5e
   ```
 - **Windows 校验命令（PowerShell / CMD）**：
   ```powershell
-  certutil -hashfile HaoAI-Director-1.3.2-Windows-x64.exe SHA256
+  certutil -hashfile HaoAI-Director-1.3.3-Windows-x64.exe SHA256
   ```
 
 ---
@@ -70,7 +70,7 @@
 
 ## 快速开始
 
-1. 下载并运行 `HaoAI-Director-1.3.2-Windows-x64.exe` 完成安装。
+1. 下载并运行 `HaoAI-Director-1.3.3-Windows-x64.exe` 完成安装。
 2. 前往 [好AI官网（haoaicenter.com）](https://haoaicenter.com) 注册登录并开通对应套餐。
 3. 打开 **好AI导演**，一键登录/连接账号后即可同步模型配置并开始创作。
 4. 应用内置自动更新，后续版本发布后将在启动时自动检测提示升级。
