@@ -1,0 +1,19 @@
+name: 功能建议（Feature Request）
+description: 提出新功能想法、体验改进或新模型/视频能力建议
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 你希望解决什么创作痛点？
+      placeholder: 描述你在使用好AI导演做视频时遇到的效率瓶颈或缺失能力
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 你期望的功能形态
+      placeholder: 描述希望新增的功能或交互方式
+    validations:
+      required: true

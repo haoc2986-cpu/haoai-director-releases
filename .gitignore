@@ -1,0 +1,9 @@
+.DS_Store
+Thumbs.db
+*.exe
+*.blockmap
+*.zip
+*.log
+*.env
+*.key
+*.pem

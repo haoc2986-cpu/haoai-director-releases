@@ -1,0 +1,37 @@
+name: 问题反馈（Bug Report）
+description: 反馈好AI导演桌面端使用中遇到的故障或异常
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！提交问题时请**切勿附带任何个人 API 密钥、密码或隐私敏感信息**。
+  - type: input
+    id: version
+    attributes:
+      label: 应用版本号
+      placeholder: 例如 v1.3.2
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: 操作系统
+      placeholder: 例如 Windows 11 23H2 x64
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述与复现步骤
+      placeholder: 请简述你正在执行的操作、预期结果以及实际出现的现象或错误提示
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: 补充信息（截图 / 发生时间）
+      placeholder: 可粘贴脱敏截图或大概发生时间，便于排查
+    validations:
+      required: false
